@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ben",
+      "email": "ben@example.com",
+      "projects": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ness",
+      "email": "ness@example.com",
+      "projects": []
+    },
+    {
+      "id": 3,
+      "name": "Leland",
+      "email": "leland@example.com",
+      "projects": []
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "CLI Tool",
+      "description": "",
+      "due_date": "2025-04-15T00:00:00",
+      "user_id": 1,
+      "tasks": [
+        1
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Build parser",
+      "status": "complete",
+      "project_id": 1,
+      "assigned_to": 1
+    }
+  ],
+  "counters": {
+    "user": 4,
+    "project": 2,
+    "task": 2
+  }
+}
